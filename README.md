@@ -18,11 +18,11 @@ The project uses a salary dataset to predict a user's "package" based on their "
 
 The model follows the linear equation: y = mx + c.
 
-Slope (m): Calculated as the covariance of $x$ and $y$ divided by the variance of $x$.$$m = \frac{\sum (x - \bar{x})(y - \bar{y})}{\sum (x - \bar{x})^2}
+Slope (m): Calculated as the covariance of $x$ and $y$ divided by the variance of sum (x - x's mean) * (y - y's mean)  /  sum (x - x's mean)^2
 
 
 
-$$Intercept ($c$): Calculated using the means of $x$ and $y$ once the slope is known.$$c = \bar{y} - m\bar{x}$$
+$$Intercept ($c$): Calculated using the means of $x$ and $y$ once the slope is known. Y's mean - (m * X's mean) 
 
 
 💻 Implementation Details
@@ -54,5 +54,4 @@ The project is divided into two main parts:
   
     Library Intercept: 24380.201
 
-   
-    🛠️ RequirementsPython  -  NumPy  -  Pandas  -  Scikit-Learn
+  🛠️ RequirementsPython  -  NumPy  -  Pandas  -  Scikit-Learn
